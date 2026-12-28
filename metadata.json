@@ -1,0 +1,6 @@
+{
+  "name": "TapNGrab — Online Shopping Sri Lanka",
+  "description": "Mobile-responsive Sri Lankan e-commerce marketplace with PayPlus UAT payment gateway integration and protected /admin management & reporting portal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
